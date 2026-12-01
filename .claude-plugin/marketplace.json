@@ -1,6 +1,6 @@
 {
   "name": "vbc-mods",
-  "description": "Claude Code mods for the VBC: displays and extensions for the terminal and the desktop app",
+  "description": "Claude Code plugins for the VBC: mods for the terminal and the desktop app, and skills for shared services",
   "owner": {
     "name": "Ronny Zimmermann"
   },
@@ -16,6 +16,10 @@
     {
       "name": "slurm-watch",
       "source": "./mods/slurm-watch"
+    },
+    {
+      "name": "shared-services-sop",
+      "source": "./mods/shared-services-sop"
     }
   ]
 }
