@@ -152,7 +152,7 @@ const REAL = [
   line({
     id: '1455868', state: 'COMPLETED', elapsed: '00:02:04', exit: '0:0', elapsedRaw: '124', limit: '480',
     totalCpu: '00:00.500', cpuTime: '124', cpus: '1', tres: 'billing=1,cpu=1,mem=3800M,node=1',
-    workDir: '/users/zimmermanr', out: 'slurm-%j.out', name: 'wrap',
+    workDir: '/users/alice', out: 'slurm-%j.out', name: 'wrap',
   }),
   line({
     id: '1455868.batch', state: 'COMPLETED', elapsed: '00:02:04', exit: '0:0', elapsedRaw: '124',
@@ -170,8 +170,8 @@ const REAL_USAGE: Usage = {
   memAlloc: 3800 * MiB,
   elapsedS: 124,
   limitS: 480 * 60,
-  logOut: '/users/zimmermanr/slurm-1455868.out',
-  logErr: '/users/zimmermanr/slurm-1455868.out',
+  logOut: '/users/alice/slurm-1455868.out',
+  logErr: '/users/alice/slurm-1455868.out',
   stepOom: false,
 }
 
@@ -779,7 +779,7 @@ describe('parseSacct', () => {
       memAlloc: 3800 * MiB,
       nodes: 1,
       nameExact: true,
-      workDir: '/users/zimmermanr',
+      workDir: '/users/alice',
       stdOut: 'slurm-%j.out',
       stdErr: '',
     })
@@ -1815,7 +1815,7 @@ describe('noteText', () => {
       '- Slurm job 1455868 (job name: wrap) on cbe.next ended: COMPLETED (exit code 0:0, elapsed 00:02:04).',
       '  Usage: CPU 0.4 % of 1 CPU, memory peak 28 MB of 3.7 GB, time 2 min of 8 h.',
       '  Suggestion: Used 28 MB of 3.7 GB and 2 min of 8 h. For a run of this size, try --mem=1G --time=00:30:00.',
-      '  Output log: `/users/zimmermanr/slurm-1455868.out`',
+      '  Output log: `/users/alice/slurm-1455868.out`',
       '- Slurm job 9 (job name: x) ended: FAILED (exit code 1:0, elapsed 00:00:03).',
       '  Suggestion: Ended with FAILED, exit code 1:0. The error log says why.',
       '  Output log: `/w/x-9.out`',
