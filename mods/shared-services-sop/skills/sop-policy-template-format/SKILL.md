@@ -18,7 +18,7 @@ The method below is implemented in `${CLAUDE_PLUGIN_ROOT}/skills/sop-policy-temp
 - `check_text_identity.py <source> <result>`: compares the text of the source with the body of the result; exit code 0 means identical, otherwise it prints a word diff.
 - `test_scripts.py`: self-test against the bundled template.
 
-meta.json. Leave a value empty or omit it when it is unknown, never invent it. An empty value clears the template's sample text (for example "Lindenberger,Josefine", "V 2.0"); only the valid-since line and the signature labels keep the template's blank line / labels when omitted.
+meta.json. Leave a value empty or omit it when it is unknown, never invent it. An empty value clears the template's sample text (for example "Enter author here", "V 2.0"); only the valid-since line and the signature labels keep the template's blank line / labels when omitted.
 
 ```json
 {
