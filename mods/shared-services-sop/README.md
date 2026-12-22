@@ -31,7 +31,7 @@ Claude reports what you should confirm: checked institutes, version and date tak
 ```
 skills/sop-policy-template-format/
   SKILL.md                               the method
-  assets/Template SOP_policy_shared.dotm the template (unchanged copy)
+  assets/Template SOP_policy_shared.dotm the template (sample author is a placeholder)
   scripts/inspect_template.py            prints the template's structure
   scripts/build_from_template.py         builds the .docx
   scripts/check_text_identity.py         compares source and result text

@@ -56,7 +56,7 @@ def main():
         assert "8343900" in z.read("word/footer4.xml").decode()
         for part in ("word/document.xml", "word/header2.xml", "docProps/core.xml", "docProps/app.xml"):
             text = z.read(part).decode()
-            for sample in ("Lindenberger", "V 2.0", "Enter title here", "DD. Month", "10. August 2026"):
+            for sample in ("Enter author here", "V 2.0", "Enter title here", "DD. Month", "10. August 2026"):
                 assert sample not in text, "template sample %r left in %s" % (sample, part)
     print("all checks passed")
 

@@ -1,6 +1,6 @@
 {
   "name": "shared-services-sop",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Brings policies and SOPs into the shared GMI / IMBA / IMP SOP/Policy Word template (cover page, version tables, header and footer)",
   "author": {
     "name": "Ronny Zimmermann"
